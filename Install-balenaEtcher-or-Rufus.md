@@ -1,0 +1,1 @@
+Launch the installer for balenaEtcher or Rufus
