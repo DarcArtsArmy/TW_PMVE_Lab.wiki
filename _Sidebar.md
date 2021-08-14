@@ -7,5 +7,6 @@
       <li> <a href="https://github.com/DarcArtsArmy/TW_PMVE_Lab/wiki/Write-Proxmox-VE-ISO-to-UFD"> Write Proxmox VE ISO to UFD </a></li>
     </ul>
   <li> <a href="https://github.com/DarcArtsArmy/TW_PMVE_Lab/wiki/Proxmox-VE-Installation"> Proxmox VE Installation </a></li>
+  <li> <a href="https://github.com/DarcArtsArmy/TW_PMVE_Lab/wiki/Instaling-Kemp"> Installing Kemp </a></li>
 </li>
 </ul>
